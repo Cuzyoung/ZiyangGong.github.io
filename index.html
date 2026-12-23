@@ -1,431 +1,112 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ziyang Gong</title>
-  <meta name="description" content="Ziyang Gong" />
-
-  <!-- favicon -->
+  <title>Ziyang Gong · 龚子洋</title>
+  <meta name="description" content="Ziyang Gong, PhD student at Shanghai Jiao Tong University. Research on real-world robot deployment, with an interest in applications that serve the public good." />
   <link rel="icon" type="image/png" href="assets/favicon.png?v=4" />
-
-  <!-- fonts & icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link rel="stylesheet" href="css/style.css?v=17" />
+  <link rel="stylesheet" href="css/style.css?v=25" />
 </head>
-
 <body>
-
-  <!-- ===== Header ===== -->
-  <header class="header">
-    <div class="brand">
-      <span class="brand-dot"></span>
-      <span>Ziyang Gong</span>      
+  <header>
+    <div class="mantra">
+      <a href="#about" aria-label="About Ziyang Gong">
+        <img src="assets/favicon.png?v=4" width="34" height="34" alt="" />
+      </a>
+      <span lang="sa-Latn">Oṃ a ra pa ca na dhīḥ</span>
     </div>
-    <!-- 点赞按钮 -->
-    <div class="like-container" id="likeContainer">
-      <button class="like-btn" id="likeBtn" aria-label="点赞">
-        <i class="fa-solid fa-heart" id="likeIcon"></i> 
-      </button>
-      <span class="like-count" id="likeCount">0</span>
-    </div>
-    <nav class="nav" aria-label="Primary">
+    <nav aria-label="Main">
       <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#works" data-section-tab="publications">Publications</a>
-      <a href="#works" data-section-tab="funding">Funding</a>
-      <a href="#works" data-section-tab="blog">Blog &amp; Podcast</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
     </nav>
   </header>
 
-  <div class="wrap">
-
-    <!-- ===== About ===== -->
-    <div class="card" id="about">
-      <div class="hero">
-        <div class="photo">
-          <img src="assets/gzy.jpg?v=20261106" alt="portrait" />
-        </div>
-
-        <div class="intro">
-          <h1>Ziyang Gong (龚子洋)</h1>
-          <div class="subtitle">
-            <span>PhD Student</span>
-            <span class="dot-sep"></span>
-            <span>School of Computer Science, Shanghai Jiao Tong University</span>
-          </div>
-
-          <p class="bio">
-            Welcome. I am <b>Ziyang Gong</b>, a 1st-year Ph.D. student at School of Computer Science, Shanghai Jiao Tong University, co-supervised by <b>Asst. Prof. Xue Yang</b> and <b>Prof. Junchi Yan</b> (IAPR Fellow and ICML Board).
-          </p>
-          <p class="bio">
-            I keep thinking about how, as more and more robotics knowledge is internalized by frontier models, the next generations of foundation models will reshape the way we ask questions, run experiments, and advance research. If you share a passion for <b>Frontier Models &amp; Robotics</b>, feel free to reach out — I would love to discuss and collaborate.
-          </p>
-          <p class="email">gongziyang@sjtu.edu.cn</p>
-
-          <div class="link-group">
-            <a class="link-btn primary" href="https://scholar.google.com/citations?user=cWip8QgAAAAJ&hl=zh-CN" target="_blank" rel="noopener">
-              <i class="fa-solid fa-graduation-cap"></i>Google Scholar
-            </a>
-            <a class="link-btn" href="https://github.com/Cuzyoung" target="_blank" rel="noopener">
-              <i class="fa-brands fa-github"></i>GitHub
-            </a>
-          </div>
-
-          <div class="affiliations-marquee" aria-label="Affiliations">
-            <div class="affiliations-viewport">
-              <div class="affiliations-track">
-              <div class="affiliation-set">
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sjtu.png" alt="SJTU"/></div>
-                  <span class="label">Ph.D.</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/microsoft.svg" alt="Microsoft"/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/ace.jpg" alt="ACE Robotics"/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sensetime.png" alt="SenseTime"/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/thu.png" alt="Tsinghua University"/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/ailab.png" alt="Shanghai AI Lab"/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sysu.jpeg" alt="Sun Yat-sen University"/></div>
-                  <span class="label">M.E.</span>
-                </div>
-              </div>
-              <div class="affiliation-set" aria-hidden="true">
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sjtu.png" alt=""/></div>
-                  <span class="label">Ph.D.</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/microsoft.svg" alt=""/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/ace.jpg" alt=""/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sensetime.png" alt=""/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/thu.png" alt=""/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/ailab.png" alt=""/></div>
-                  <span class="label">Internship</span>
-                </div>
-                <div class="affiliation">
-                  <div class="logo-box"><img src="assets/logos/sysu.jpeg" alt=""/></div>
-                  <span class="label">M.E.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          </div>
-        </div>
+  <main>
+    <section id="about" aria-labelledby="name">
+      <h1 id="name">Ziyang Gong <span lang="zh-CN">龚子洋</span></h1>
+      <img class="portrait" src="assets/gzy.jpg?v=20261106" alt="Ziyang Gong" width="200" height="200" />
+      <p class="affiliation">PhD student at Shanghai&nbsp;Jiao&nbsp;Tong&nbsp;University, advised by Xue&nbsp;Yang and Junchi&nbsp;Yan.</p>
+      <p class="bio">My research focuses on real-world robot deployment. I hope to do more work that serves the public good.</p>
+      <div class="contact">
+        <a href="mailto:gongziyang@sjtu.edu.cn">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="2" y="4.5" width="20" height="15" rx="2" />
+            <path d="m3 6 9 7 9-7" />
+          </svg>
+          gongziyang@sjtu.edu.cn
+        </a>
+        <a href="https://scholar.google.com/citations?user=cWip8QgAAAAJ&amp;hl=zh-CN">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m1 9 11-5 11 5-11 5L1 9Zm4 2v6q7 6 14 0v-6m3-1v6" />
+          </svg>
+          Google Scholar
+        </a>
+        <a href="https://github.com/Cuzyoung">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M9 21.5v-3.4c-3.7 1.2-4.6-1.6-4.6-1.6-.6-1.2-1.3-1.4-1.3-1.4M15 21.5v-3.8a3.5 3.5 0 0 0-.9-2.6c3-.35 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.9 4.9 0 0 0-.2-3.4s-1.2-.4-3.9 1.3a13 13 0 0 0-5.5 0C6.6 1.1 5.4 1.5 5.4 1.5a5 5 0 0 0-.2 3.4 5.2 5.2 0 0 0-1.4 3.6c0 5.1 3.1 6.25 6.1 6.6a3.5 3.5 0 0 0-.9 2.6v.4" />
+          </svg>
+          GitHub
+        </a>
       </div>
-    </div>
+    </section>
 
-    <!-- ===== News & Updates ===== -->
-    <div class="card" id="news">
-      <h2 class="card-title">
-        <i class="fa-solid fa-bullhorn icon"></i>News &amp; Updates
-      </h2>
-      <ul class="timeline">
-        <li class="timeline-item">
-          <div class="time">2026-11</div>
-          <div class="desc">🎉 Congratulations to <b>BEAKER</b> on being accepted to <b>NeurIPS 2026</b> (Evaluations and Datasets) as a <b>Spotlight</b>!</div>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3><a class="primary" href="https://sii-liulab.github.io/manimux/">ManiMux</a></h3>
+          <p>Everyone’s Real-Robot Deployment Platform across <span>VLA / WAM / RUA</span></p>
+          <div class="links">
+            <a href="https://github.com/SII-LiuLab/manimux" aria-label="See more about ManiMux on GitHub">See more</a>
+          </div>
         </li>
-        <li class="timeline-item">
-          <div class="time">2026-09</div>
-          <div class="desc">🎉 Congratulations to <b>SkillOpt</b> on being accepted to <b>NeurIPS 2026</b> as a <b>Spotlight</b>!</div>
+        <li>
+          <h3>ACE-Brain</h3>
+          <p>Multimodal large language models for robots by <span>ACE Robotics (<span lang="zh-CN">大晓机器人</span>)</span></p>
+          <details class="choices">
+            <summary aria-label="See more ACE-Brain versions">See more</summary>
+            <div class="links">
+              <a href="https://daxiaorobotics.github.io/ACE-Brain-0/" aria-label="v0 of ACE-Brain" title="ACE-Brain-0">v0</a>
+              <a href="https://daxiaorobotics.github.io/ACE-Brain-0.5/" aria-label="v0.5 of ACE-Brain" title="ACE-Brain-0.5">v0.5</a>
+            </div>
+          </details>
         </li>
-
-        <li class="timeline-item">
-          <div class="time">2026-06</div>
-          <div class="desc">🎉 Grateful to be selected in the first cohort of the 2026 <b>CCF PhD Student Funding Program (Phase I)</b>, as one of only <b>10</b> recipients nationwide.</div>
+        <li>
+          <h3>BEAKER</h3>
+          <p>An expert-curated benchmark for embodied AI in automated chemistry labs</p>
+          <div class="links">
+            <a class="primary" href="https://huggingface.co/datasets/HydroSophyTech/BEAKER" aria-label="See more about the BEAKER dataset">See more</a>
+          </div>
         </li>
-        <li class="timeline-item">
-          <div class="time">2026-06</div>
-          <div class="desc">🎉 We release <b>SkillOpt</b>, a text-space optimizer for self-evolving agent skills. Our GitHub repo has garnered <b><span data-github-stars="microsoft/SkillOpt" data-github-stars-fallback="8.1k">8.1k</span> stars</b>!</div>
-        </li>
-        <li class="timeline-item">
-          <div class="time">2026-03</div>
-          <div class="desc">🎉 We release the ACE-Brain-0 Technical Report! Welcome to <a href="https://ace-brain-team.github.io/ACE-Brain-0/" target="_blank" rel="noopener">click here</a> to check it out</div>
+        <li>
+          <h3>SkillOpt</h3>
+          <p>Executive Strategy for Self-Evolving Agent Skills</p>
+          <div class="links">
+            <a class="primary" href="https://microsoft.github.io/SkillOpt/" aria-label="See more about SkillOpt">See more</a>
+          </div>
         </li>
       </ul>
-    </div>
+    </section>
 
-    <!-- ===== Publications & Funding ===== -->
-    <div class="card" id="works">
-      <div class="section-switcher" role="tablist" aria-label="Publications, Funding, and Blog &amp; Podcast">
-        <button type="button" class="section-tab is-active" role="tab" id="tab-publications" data-section="publications" aria-selected="true" aria-controls="publications-panel">
-          <i class="fa-solid fa-book"></i> Publications
-        </button>
-        <button type="button" class="section-tab" role="tab" id="tab-funding" data-section="funding" aria-selected="false" aria-controls="funding-panel">
-          <i class="fa-solid fa-award"></i> Funding
-        </button>
-        <button type="button" class="section-tab" role="tab" id="tab-blog" data-section="blog" aria-selected="false" aria-controls="blog-panel">
-          <i class="fa-solid fa-wine-glass"></i> Blog &amp; Podcast
-        </button>
-      </div>
-
-      <div id="publications-panel" class="section-panel is-active" role="tabpanel" aria-labelledby="tab-publications">
-
-      <!-- Filter bar -->
-      <div class="filter-bar" role="toolbar" aria-label="Publication filters">
-        <button class="filter-tag" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter-tag" data-filter="embodied_intelligence" aria-pressed="false">Embodied Intelligence</button>
-        <button class="filter-tag" data-filter="spatial_intelligence" aria-pressed="false">Spatial Intelligence</button>
-        <button class="filter-tag" data-filter="agent" aria-pressed="false">Agent</button>
-      </div>
-
-      <p class="publication-note">* denotes equal contribution; author markers reflect verified contribution information.</p>
-      <div class="pub-list" id="pubList">
-
-        <!-- Publication: SkillOpt -->
-        <article class="pub" data-tags="agent">
-          <div class="thumb">
-            <img src="assets/papers/skillopt.png" alt="SkillOpt thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</div>
-            <div class="pauth">Yifan Yang*, <b>Ziyang Gong*</b>, Weiquan Huang*, Qihao Yang*, Ziwei Zhou*, Zisu Huang*, Yan Li, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Yuqing Yang, Dongdong Chen, Xue Yang, Chong Luo</div>
-            <div class="pmeta">
-              <span class="venue-badge distinction-badge">NeurIPS 2026 · Spotlight</span>
-              <span class="venue-badge star-badge"><i class="fa-brands fa-github"></i> <span data-github-stars="microsoft/SkillOpt" data-github-stars-fallback="8.1k">8.1k</span> Stars</span>
-            </div>
-            <div class="plinkline">
-              <a href="https://arxiv.org/abs/2605.23904" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>Paper</a>
-              <a href="https://microsoft.github.io/SkillOpt/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Project</a>
-              <a href="https://github.com/microsoft/SkillOpt" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
-              <span class="tag">Agent</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication: BEAKER -->
-        <article class="pub" data-tags="embodied_intelligence">
-          <div class="thumb">
-            <img src="assets/papers/beaker.png?v=20261106" alt="BEAKER thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">BEAKER: An Expert-Curated Benchmark for Embodied Brains in Self-Driving Chemical Laboratories</div>
-            <div class="pauth">Fei Lin*, Tengchao Zhang*, <b>Ziyang Gong*</b>, Xiaotong Yu, Bohan Zhang, Yifan Zhou, Qihao Yang, Ji Dai, Dong Li, Yining Jiang, Qinghua Ni, Jun Huang, Qiang Zhang, Yue Zhou, Zhihang Zhong, Yonglin Tian, Fei-Yue Wang, Xue Yang</div>
-            <div class="pmeta">
-              <span class="venue-badge distinction-badge">NeurIPS 2026 · Spotlight</span>
-            </div>
-            <div class="plinkline">
-              <a href="https://arxiv.org/abs/2611.06911" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>Paper</a>
-              <span class="tag">Embodied Intelligence</span>
-              <span class="tag">Benchmark</span>
-            </div>
-          </div>
-        </article>
-
-
-        <!-- Publication 1 -->
-        <article class="pub" data-tags="embodied_intelligence">
-          <div class="thumb">
-            <img src="assets/papers/ace-brain.png" alt="ACE-Brain-0 thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments</div>
-            <div class="pauth"><b>Ziyang Gong*</b>,Zehang Luo*,Anke Tang*,Zhe Liu*,Shi Fu,Zhi Hou,Ganlin Yang,Weiyun Wang,Xiaofeng Wang,Jianbo Liu,Gen Luo,Haolan Kang,Shuang Luo,Yue Zhou,Yong Luo,Li Shen,Xiaosong Jia,Yao Mu,Xue Yang,Chunxiao Liu,Junchi Yan,Hengshuang Zhao,Dacheng Tao,Xiaogang Wang</div>
-            <div class="pmeta"><span class="venue-badge">Technical Report</span></div>
-            <div class="plinkline">
-              <a href="https://arxiv.org/pdf/2603.03198" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>Paper</a>
-              <a href="https://ace-brain-team.github.io/ACE-Brain-0/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Project</a>
-              <a href="https://github.com/ACE-Brain-Team/ACE-Brain-0" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
-              <span class="tag">Embodied Intelligence</span>
-              <span class="tag">Spatial Intelligence</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 2 -->
-        <article class="pub" data-tags="embodied_intelligence,spatial_intelligence">
-          <div class="thumb">
-            <img src="assets/papers/vebrain.png" alt="VeBrain-1.5 thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">Visual Embodied Brain-1.5: Enhanced Perception, Spatial Reasoning and Robot Control in Spaces</div>
-            <div class="pauth">Ganlin Yang*, Gen Luo*, <b>Ziyang Gong*</b>, Guanzhou Chen*, Haonan Duan, Tianyi Zhang, Wengang Zhou, Yu Qiao, Wenhai Wang, Xizhou Zhu, Jifeng Dai</div>
-            <div class="pmeta"><span class="venue-badge">IEEE TPAMI 2026</span></div>
-            <div class="plinkline">
-              <a href="https://doi.org/10.1109/TPAMI.2026.3728098" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>Paper</a>
-              <a href="https://internvl.github.io/blog/2025-05-26-VeBrain/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Project</a>
-              <a href="https://github.com/OpenGVLab/VeBrain" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
-              <span class="tag">Embodied Intelligence</span>
-              <span class="tag">Spatial Intelligence</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 3 -->
-        <article class="pub" data-tags="spatial_intelligence">
-          <div class="thumb">
-            <img src="assets/papers/space-10.png" alt="Space-10 thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">Space-10: A comprehensive benchmark for multimodal large language models in compositional spatial intelligence</div>
-            <div class="pauth"><b>Ziyang Gong*</b>, Wenhao Li*, Oliver Ma*, Songyuan Li, Zhaokai Wang, Jiayi Ji, Xue Yang, Gen Luo, Junchi Yan, Rongrong Ji</div>
-            <div class="pmeta"><span class="venue-badge">ICLR 2026</span></div>
-            <div class="plinkline">
-              <a href="https://arxiv.org/abs/2506.07966" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>Paper</a>
-              <a href="https://github.com/VisionXLab/SpaCE-10" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Project</a>
-              <a href="https://github.com/VisionXLab/SpaCE-10" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
-              <!-- <span class="tag">Embodied Intelligence</span> -->
-              <span class="tag">Spatial Intelligence</span>
-              <span class="tag">Benchmark</span>
-
-            </div>
-          </div>
-        </article>
-
-
-
-
-        <!-- Publication 6 -->
-        <article class="pub" data-tags="embodied_intelligence">
-          <div class="thumb">
-            <img src="assets/papers/rovi.jpg" alt="Robotic visual instruction thumbnail">
-          </div>
-          <div class="content">
-            <div class="ptitle">Robotic visual instruction</div>
-            <div class="pauth">Yanbang Li, <b>Ziyang Gong</b>, Haoyang Li, Xiaoqi Huang, Haolan Kang, Guangping Bai, Xianzheng Ma</div>
-            <div class="pmeta"><span class="venue-badge">CVPR 2025</span></div>
-            <div class="plinkline">
-              <a href="http://openaccess.thecvf.com/content/CVPR2025/papers/Li_Robotic_Visual_Instruction_CVPR_2025_paper.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i>paper</a>
-              <a href="https://robotic-visual-instruction.github.io/" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i>Project</a>
-              <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-code"></i>Code</a>
-              <span class="tag">Embodied Intelligence</span>
-              <span class="tag">Embodied Vision</span>
-            </div>
-          </div>
-        </article>
-
-
-
-
-      </div>
-      </div>
-
-      <div id="funding-panel" class="section-panel" role="tabpanel" aria-labelledby="tab-funding" hidden>
-        <div class="funding-list">
-
-          <article class="funding">
-            <div class="funding-logo">
-              <img src="assets/logos/ccf.png" alt="China Computer Federation (CCF)">
-            </div>
-            <div class="content">
-              <div class="ftitle">CCF PhD Student Funding Program (Phase I, 2026)</div>
-              <div class="forg">China Computer Federation (中国计算机学会 · CCF Doctoral Student Funding Program)</div>
-              <div class="fmeta">
-                <span class="venue-badge">2026</span>
-                <span class="venue-badge">National · 10 Awardees</span>
-              </div>
-              <div class="fdesc">
-                Selected in the first cohort of the <b>CCF PhD Student Funding Program (Phase I, 2026)</b>, as one of only <b>10</b> recipients nationwide.
-                Project: <i>国产框架驱动的空间智能具身基座模型：从基准评测到城市环卫落地</i>.
-              </div>
-              <div class="flinkline">
-                <a href="https://www.ccf.org.cn/rewardsandincentives/incentiveproject/bsszzjh/2026-06-03/900463.shtml" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Official Announcement</a>
-                <a href="https://www.ccf.org.cn/" target="_blank" rel="noopener"><i class="fa-solid fa-building"></i>CCF</a>
-              </div>
-            </div>
-          </article>
-
+    <section id="blog" aria-labelledby="blog-heading">
+      <h2 id="blog-heading">Blog</h2>
+      <article class="post">
+        <div class="post-copy">
+          <h3><a href="https://cuzyoung.github.io/robotics-weight-editing/en/" hreflang="en">We Asked Opus-5.5 to Edit π₀.₅’s Weights. AutoResearch Made It Happen.</a></h3>
+          <p>We explored why weight editing works and how it can help us deploy robots.</p>
         </div>
-      </div>
-
-      <div id="blog-panel" class="section-panel" role="tabpanel" aria-labelledby="tab-blog" hidden>
-        <div class="pub-list" id="blogList">
-
-          <article class="pub">
-            <div class="thumb">
-              <video
-                src="https://cuzyoung.github.io/robotics-weight-editing/assets/bottles-combined-comparison.mp4"
-                poster="assets/blogs/robotics-weight-editing.jpg"
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                aria-label="Bottle placement comparison at 30, 35, and 40 Hz"
-              ></video>
-            </div>
-            <div class="content">
-              <div class="ptitle">We Asked Opus-5.5 to Edit π₀.₅’s Weights. AutoResearch Made It Happen.</div>
-              <div class="pauth"><b>Ziyang Gong</b>, Kaifeng Zheng, Yingrui Huang, Wendi Chen, Jiaguo Tian, Junkai Yang, Minghuan Liu, Zhenjie Yang</div>
-              <div class="pmeta">
-                <span class="venue-badge">Blog</span>
-                <span class="venue-badge">Robotics · Weight Editing · AutoResearch</span>
-              </div>
-              <div class="pabstract">
-                Two findings: a RoPE-based route to faster robot actions and an unexpected RTC prefix bug.
-              </div>
-              <div class="plinkline">
-                <a href="https://cuzyoung.github.io/robotics-weight-editing/en/" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i>Watch</a>
-                <a href="https://cuzyoung.github.io/robotics-weight-editing/" target="_blank" rel="noopener"><i class="fa-solid fa-book-open"></i>Read</a>
-                <span class="tag">Embodied Intelligence</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
-      <!-- Visitor map -->
-      <div class="visitors-section">
-        <h3 class="visitors-title">
-          <i class="fa-solid fa-earth-americas"></i> Visitors
-        </h3>
-        <div class="visitors-map-frame" id="visitors-map-frame">
-          <div id="visitors-map" class="visitors-map" data-map-site-id="VTXtjwowwzjph_oxeD-vtMi1fEFITz84P0C6mc0zB0A"></div>
-        </div>
-        <p id="visitors-map-fallback" class="visitors-map-fallback" hidden>
-          Live visitor map is unavailable in some networks.
-          <a href="https://mapmyvisitors.com/" target="_blank" rel="noopener">MapMyVisitors</a>
-        </p>
-      </div>
-
-      <div class="footer">
-        <div>Last updated: <span id="lastUpdated">YYYY-MM-DD</span></div>
-        <div>Tip: press <span class="kbd">/</span> to focus filters</div>
-      </div>
-    </div>
-
-  </div>
-
-  <footer class="footer" style="text-align: center; padding: var(--paddingLG) 0;">
-    <div style="color: var(--colorTextTertiary); font-size: var(--fontSizeSm);">
-      Last updated: <span id="lastUpdated">2026-11-06</span> · 
-      <a href="https://github.com/Cuzyoung/Cuzyoung.github.io" target="_blank" style="color: var(--colorTextTertiary);">
-        <i class="fa-brands fa-github"></i> Source
-      </a>
-    </div>
-  </footer>
-
-  <script src="js/main.js?v=17"></script>
+        <details class="choices">
+          <summary aria-label="See more reading options for the weight editing post">See more</summary>
+          <div class="links">
+            <a href="https://cuzyoung.github.io/robotics-weight-editing/en/" hreflang="en">English</a>
+            <a href="https://cuzyoung.github.io/robotics-weight-editing/zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
+          </div>
+        </details>
+      </article>
+      <p class="next-post">Next is on the way</p>
+    </section>
+  </main>
 </body>
 </html>
-
